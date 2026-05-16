@@ -1,0 +1,9 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" rx="28" fill="#FFF1F2"/>
+  <circle cx="250" cy="150" r="92" fill="#FCE7F3"/>
+  <path d="M215 130C215 121.163 222.163 114 231 114H269C277.837 114 285 121.163 285 130V190C285 198.837 277.837 206 269 206H231C222.163 206 215 198.837 215 190V130Z" fill="#F472B6"/>
+  <path d="M200 130C200 120.058 208.058 112 218 112H282C291.942 112 300 120.058 300 130V190C300 199.942 291.942 208 282 208H218C208.058 208 200 199.942 200 190V130Z" fill="#FBCFE8"/>
+  <circle cx="245" cy="150" r="18" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="275" cy="175" r="12" fill="#FFFFFF" opacity="0.9"/>
+  <text x="50%" y="88%" text-anchor="middle" fill="#9D174D" font-family="Inter, sans-serif" font-size="28" font-weight="700">Chocolate Shake</text>
+</svg>

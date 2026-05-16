@@ -1,0 +1,8 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" rx="28" fill="#EFF6FF"/>
+  <path d="M120 90C120 72.8783 134.878 58 152 58H348C365.122 58 380 72.8783 380 90V210C380 227.122 365.122 242 348 242H152C134.878 242 120 227.122 120 210V90Z" fill="#D1E9FF"/>
+  <circle cx="180" cy="150" r="44" fill="#8CC5FF"/>
+  <circle cx="280" cy="152" r="34" fill="#FFA77A"/>
+  <rect x="170" y="190" width="160" height="18" rx="9" fill="#8CC5FF" opacity="0.8"/>
+  <text x="50%" y="88%" text-anchor="middle" fill="#145EA8" font-family="Inter, sans-serif" font-size="28" font-weight="700">Sushi Bowl</text>
+</svg>

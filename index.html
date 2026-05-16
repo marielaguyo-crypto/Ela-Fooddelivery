@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ela Food Delivery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <img src="assets/ela-logo.svg" alt="Ela logo" class="brand-logo" />
+      <div>
+        <h1>Ela</h1>
+        <p>Fast local delivery from your favorite kitchens.</p>
+      </div>
+    </div>
+    <div class="cart-summary">
+      <span>Basket</span>
+      <strong id="cart-count">0</strong>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <section class="menu-section">
+      <h2>Menu</h2>
+      <div id="menu-items" class="menu-grid"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <h2>Your Order</h2>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-footer">
+        <div>
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button id="checkout-btn" class="checkout-btn" disabled>Place Order</button>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

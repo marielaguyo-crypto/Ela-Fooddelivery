@@ -1,0 +1,10 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" rx="28" fill="#FEE4E2"/>
+  <circle cx="150" cy="130" r="76" fill="#FFB8A0"/>
+  <ellipse cx="170" cy="155" rx="86" ry="44" fill="#FF7A5A"/>
+  <path d="M86 110C86 96.7452 97.7452 85 111 85H189C202.255 85 214 96.7452 214 110V140C214 153.255 202.255 165 189 165H111C97.7452 165 86 153.255 86 140V110Z" fill="#FEE4E2"/>
+  <circle cx="110" cy="115" r="10" fill="#fff" opacity="0.8"/>
+  <circle cx="170" cy="95" r="9" fill="#fff" opacity="0.8"/>
+  <circle cx="196" cy="145" r="8" fill="#fff" opacity="0.8"/>
+  <text x="50%" y="88%" text-anchor="middle" fill="#B24523" font-family="Inter, sans-serif" font-size="28" font-weight="700">Margherita</text>
+</svg>

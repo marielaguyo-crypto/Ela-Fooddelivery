@@ -1,0 +1,7 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="160" rx="40" fill="#FF6B4A"/>
+  <circle cx="80" cy="80" r="58" fill="#fff" fill-opacity="0.12"/>
+  <path d="M48 62C48 50.9543 57.9543 41 69 41H91C102.046 41 112 50.9543 112 62V98C112 109.046 102.046 119 91 119H69C57.9543 119 48 109.046 48 98V62Z" fill="#fff"/>
+  <path d="M58 62C58 56.4772 62.4772 52 68 52H92C97.5228 52 102 56.4772 102 62V98C102 103.523 97.5228 108 92 108H68C62.4772 108 58 103.523 58 98V62Z" fill="#FF6B4A"/>
+  <text x="80" y="92" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="40" font-weight="700">E</text>
+</svg>

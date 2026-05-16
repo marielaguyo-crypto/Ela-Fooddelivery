@@ -1,0 +1,8 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" rx="28" fill="#ECFDF5"/>
+  <path d="M130 95C130 78.4315 143.432 65 160 65H340C356.568 65 370 78.4315 370 95V205C370 221.568 356.568 235 340 235H160C143.432 235 130 221.568 130 205V95Z" fill="#BBF7D0"/>
+  <circle cx="190" cy="150" r="42" fill="#4ADE80"/>
+  <circle cx="260" cy="160" r="32" fill="#FDE68A"/>
+  <rect x="150" y="100" width="200" height="16" rx="8" fill="#A7F3D0" opacity="0.9"/>
+  <text x="50%" y="88%" text-anchor="middle" fill="#166534" font-family="Inter, sans-serif" font-size="28" font-weight="700">Veggie Burger</text>
+</svg>

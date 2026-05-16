@@ -1,0 +1,9 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="300" rx="28" fill="#FFF7ED"/>
+  <rect x="130" y="80" width="240" height="140" rx="20" fill="#FDBA74"/>
+  <path d="M150 100C150 92.268 156.268 86 164 86H336C343.732 86 350 92.268 350 100V220C350 227.732 343.732 234 336 234H164C156.268 234 150 227.732 150 220V100Z" fill="#F97316" opacity="0.95"/>
+  <circle cx="220" cy="145" r="18" fill="#FFF2D7"/>
+  <circle cx="280" cy="155" r="18" fill="#FFF2D7"/>
+  <circle cx="245" cy="175" r="20" fill="#FCD34D"/>
+  <text x="50%" y="88%" text-anchor="middle" fill="#9A3412" font-family="Inter, sans-serif" font-size="28" font-weight="700">Chicken Tacos</text>
+</svg>
